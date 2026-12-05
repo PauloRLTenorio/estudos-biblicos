@@ -1,0 +1,28 @@
+{
+  "estudos": [
+    {
+      "id": "csra",
+      "capa": "capas/csra.jpg",
+      "tipo": "Livro",
+      "titulo": "Conselhos Sobre o Regime Alimentar",
+      "descricao": "Comer, pensar e viver com equilíbrio: uma jornada em cartões curtos pelas ideias do livro de Ellen G. White.",
+      "url": "https://paulorltenorio.github.io/CSRA/"
+    },
+    {
+      "id": "vj",
+      "capa": "capas/vida-de-jesus.jpg",
+      "tipo": "Livro",
+      "titulo": "Vida de Jesus",
+      "descricao": "De uma noite em Belém ao lar que Ele prepara: a vida de Jesus em cartões curtos, a partir do livro de Ellen G. White.",
+      "url": "https://paulorltenorio.github.io/VJ/"
+    },
+    {
+      "id": "bem-aventurancas",
+      "capa": "capas/bem-aventurancas.jpg",
+      "tipo": "Sermão do Monte",
+      "titulo": "Bem-aventuranças",
+      "descricao": "O caminho e as oito portas de Mateus 5:3–12. Escolha uma porta para estudar cada bem-aventurança.",
+      "url": "https://meditacoesbiblicas.github.io/meditacoes-biblicas/bem-aventurancas/caminho-ampliado.html"
+    }
+  ]
+}
