@@ -1,52 +1,73 @@
 {
-  "estudos": [
+  "grupos": [
     {
-      "id": "csra",
-      "capa": "capas/csra.jpg",
-      "tipo": "Livro",
-      "titulo": "Conselhos Sobre o Regime Alimentar",
-      "descricao": "Comer, pensar e viver com equilíbrio: uma jornada em cartões curtos pelas ideias do livro de Ellen G. White.",
-      "url": "https://paulorltenorio.github.io/CSRA/"
+      "id": "livros",
+      "titulo": "Livros",
+      "descricao": "Livros de Ellen G. White em jornadas de cartões curtos e em pequenos filmes.",
+      "itens": [
+        {
+          "id": "csra",
+          "capa": "capas/csra.jpg",
+          "tipo": "Livro em cartões",
+          "titulo": "Conselhos Sobre o Regime Alimentar",
+          "descricao": "Comer, pensar e viver com equilíbrio: uma jornada em cartões curtos pelas ideias do livro de Ellen G. White.",
+          "url": "https://paulorltenorio.github.io/CSRA/"
+        },
+        {
+          "id": "vj",
+          "capa": "capas/vida-de-jesus.jpg",
+          "tipo": "Livro em cartões",
+          "titulo": "Vida de Jesus",
+          "descricao": "De uma noite em Belém ao lar que Ele prepara: a vida de Jesus em cartões curtos, a partir do livro de Ellen G. White.",
+          "url": "https://paulorltenorio.github.io/VJ/"
+        },
+        {
+          "id": "vida-de-jesus-em-cenas",
+          "capa": "capas/vida-de-jesus-em-cenas.jpg",
+          "tipo": "Livro em filme",
+          "titulo": "Vida de Jesus em Cenas",
+          "descricao": "O livro Vida de Jesus em pequenos filmes, capítulo por capítulo. Em construção: começando por A Paixão de Cristo em Cenas.",
+          "url": "https://paulorltenorio.github.io/paixao-em-cenas/"
+        }
+      ]
     },
     {
-      "id": "vj",
-      "capa": "capas/vida-de-jesus.jpg",
-      "tipo": "Livro",
-      "titulo": "Vida de Jesus",
-      "descricao": "De uma noite em Belém ao lar que Ele prepara: a vida de Jesus em cartões curtos, a partir do livro de Ellen G. White.",
-      "url": "https://paulorltenorio.github.io/VJ/"
+      "id": "pequeninos",
+      "titulo": "Para os pequeninos",
+      "descricao": "Jesus em cenas animadas, que se tocam, com quase nenhum texto. Para crianças bem pequenas, com um adulto por perto.",
+      "itens": [
+        {
+          "id": "jesus-em-cenas",
+          "capa": "capas/jesus-em-cenas.jpg",
+          "tipo": "Para os pequeninos",
+          "titulo": "Jesus em Cenas",
+          "descricao": "A vida de Jesus em cenas animadas, que se tocam, com quase nenhum texto.",
+          "url": "https://paulorltenorio.github.io/jesus-em-cenas/"
+        },
+        {
+          "id": "desejado-em-cenas",
+          "capa": "capas/desejado-em-cenas.jpg",
+          "tipo": "Para os pequeninos",
+          "titulo": "Desejado em Cenas",
+          "descricao": "O capítulo 1 de O Desejado de Todas as Nações, “Deus conosco”, em cenas animadas e calmas, que se tocam, com pouco texto.",
+          "url": "https://paulorltenorio.github.io/desejado-em-cenas/"
+        }
+      ]
     },
     {
-      "id": "jesus-em-cenas",
-      "capa": "capas/jesus-em-cenas.jpg",
-      "tipo": "Para os pequeninos",
-      "titulo": "Jesus em Cenas",
-      "descricao": "Para crianças bem pequenas, com um adulto por perto: a vida de Jesus em cenas animadas, que se tocam, com quase nenhum texto.",
-      "url": "https://paulorltenorio.github.io/jesus-em-cenas/"
-    },
-    {
-      "id": "desejado-em-cenas",
-      "capa": "capas/desejado-em-cenas.jpg",
-      "tipo": "Em cenas",
-      "titulo": "Desejado em Cenas",
-      "descricao": "O capítulo 1 de O Desejado de Todas as Nações, “Deus conosco”, em cenas animadas e calmas, que se tocam, com pouco texto.",
-      "url": "https://paulorltenorio.github.io/desejado-em-cenas/"
-    },
-    {
-      "id": "paixao-em-cenas",
-      "capa": "capas/paixao-em-cenas.jpg",
-      "tipo": "Em cenas",
-      "titulo": "A Paixão em Cenas",
-      "descricao": "Da última Páscoa à ressurreição: os capítulos 12 a 17 de Vida de Jesus como um filme de pinturas, luz e som, quase sem texto.",
-      "url": "https://paulorltenorio.github.io/paixao-em-cenas/"
-    },
-    {
-      "id": "bem-aventurancas",
-      "capa": "capas/bem-aventurancas.jpg",
-      "tipo": "Sermão do Monte",
-      "titulo": "Bem-aventuranças",
-      "descricao": "O caminho e as oito portas de Mateus 5:3–12. Escolha uma porta para estudar cada bem-aventurança.",
-      "url": "https://meditacoesbiblicas.github.io/meditacoes-biblicas/bem-aventurancas/caminho-ampliado.html"
+      "id": "estudos",
+      "titulo": "Estudos bíblicos",
+      "descricao": "Estudos de passagens da Bíblia.",
+      "itens": [
+        {
+          "id": "bem-aventurancas",
+          "capa": "capas/bem-aventurancas.jpg",
+          "tipo": "Sermão do Monte",
+          "titulo": "Bem-aventuranças",
+          "descricao": "O caminho e as oito portas de Mateus 5:3–12. Escolha uma porta para estudar cada bem-aventurança.",
+          "url": "https://meditacoesbiblicas.github.io/meditacoes-biblicas/bem-aventurancas/caminho-ampliado.html"
+        }
+      ]
     }
   ]
 }

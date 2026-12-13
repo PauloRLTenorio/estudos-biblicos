@@ -17,4 +17,12 @@ h2{margin:0;font:700 1.3rem/1.3 Georgia,"Times New Roman",serif}
 .abrir{margin-top:auto;padding-top:8px;font-weight:700;color:var(--prim)}
 .rodape{margin-top:32px;color:var(--suave);font-size:.82rem;text-align:center}
 .aviso{color:var(--suave)}
+.voltar{display:inline-block;margin:0 0 14px;font-weight:700;color:var(--prim);text-decoration:none}
+.voltar[hidden]{display:none}
+.voltar:focus-visible{outline:3px solid var(--foco);outline-offset:3px}
+.mosaico{display:grid;gap:2px;aspect-ratio:1200/630;overflow:hidden;background:var(--linha)}
+.mosaico img{width:100%;height:100%;object-fit:cover;display:block}
+.mosaico.m2{grid-template-columns:1fr 1fr}
+.mosaico.m3{grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr}
+.mosaico.m3 img:first-child{grid-row:1/3}
 @media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
