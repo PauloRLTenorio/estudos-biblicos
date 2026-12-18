@@ -66,6 +66,14 @@
           "titulo": "Bem-aventuranças",
           "descricao": "O caminho e as oito portas de Mateus 5:3–12. Escolha uma porta para estudar cada bem-aventurança.",
           "url": "https://meditacoesbiblicas.github.io/meditacoes-biblicas/bem-aventurancas/caminho-ampliado.html"
+        },
+        {
+          "id": "lenco-dobrado",
+          "capa": "capas/lenco-dobrado.jpg",
+          "tipo": "Estudo bíblico",
+          "titulo": "O lenço dobrado",
+          "descricao": "O que Pedro e João viram no sepulcro vazio e o que isso ensina sobre fazer tudo com ordem e decência. Com textos de Ellen White.",
+          "url": "https://paulorltenorio.github.io/lenco-dobrado/"
         }
       ]
     }
