@@ -74,6 +74,14 @@
           "titulo": "O lenço dobrado",
           "descricao": "O que Pedro e João viram no sepulcro vazio e o que isso ensina sobre fazer tudo com ordem e decência. Com textos de Ellen White.",
           "url": "https://paulorltenorio.github.io/lenco-dobrado/"
+        },
+        {
+          "id": "congregar",
+          "capa": "capas/congregar.jpg",
+          "tipo": "Estudo bíblico",
+          "titulo": "Não deixando a nossa congregação",
+          "descricao": "Hebreus 10:23-25: congregar é mais do que estar junto. Uma casa interativa, o caminho de Emaús e o que aconteceu em Corinto.",
+          "url": "https://meditacoesbiblicas.github.io/meditacoes-biblicas/congregar/"
         }
       ]
     }
